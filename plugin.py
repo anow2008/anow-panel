@@ -144,7 +144,7 @@ ITEM_ICONS = {
     "cccam": "cccam",
     "epgimport anow": "epgimport",
     "epg-gold": "epggold",
-    "epgimport all channels": "epgimportplugin",
+    "epgimport all channels": "epgimport",
     "epgimport": "epgimportplugin",
     "cacheflush": "cacheflush",
     "arabicsavior": "arabicsavior", 
