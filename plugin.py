@@ -110,6 +110,7 @@ SECTION_ICONS = {
     "clean": "clean",
     "ajpanel_cmd": "commandsfile",
     "init codes": "power",
+    "downloads images": "downloadsimages",
     "install files": "opkginstall",
     "github files": "download",
 }
