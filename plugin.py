@@ -139,7 +139,7 @@ ITEM_ICONS = {
     "picons eliesat": "picons",
     "picons anow": "picons",
     "oscam-11.726-by-lenuxsat": "oscam",
-    "Oscam--levi45_12079-803": "oscam",
+    "oscam-levi45_12079-803": "oscam",
     "ncam": "ncam", 
     "config": "config",
     "softcam.key": "softcamkey",
