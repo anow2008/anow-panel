@@ -150,6 +150,7 @@ ITEM_ICONS = {
     "epgimport": "epgimportplugin",
     "cacheflush": "cacheflush",
     "arabicsavior": "arabicsavior", 
+    "oaweather": "oaweather",
     "raedquicksignal": "quicksignal",
     "footonsat": "footonsat", 
     "simplesport": "simplesport",
