@@ -92,7 +92,7 @@ SECTION_ICONS = {
     "command اوامر الانيجما2": "terminal",
     "عند تحميل صورة جديدة": "newimage",
     "تحميل اعدات للصورة": "settings",
-    "astra-sm": "abertis",
+    "abertis": "abertis",
     "astra.conf **abertis": "abertis",
     "channels": "channels",
     "picons": "picons",
