@@ -93,7 +93,7 @@ SECTION_ICONS = {
     "عند تحميل صورة جديدة": "newimage",
     "تحميل اعدات للصورة": "settings",
     "abertis": "abertis",
-    "astra.conf **abertis": "abertis",
+    "astra.conf": "abertis",
     "channels": "channels",
     "picons": "picons",
     "softcams": "softcam",
