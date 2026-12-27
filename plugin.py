@@ -141,7 +141,7 @@ ITEM_ICONS = {
     "picons anow": "picons",
     "picons khaledali": "picons",
     "oscam-11.726-by-lenuxsat": "oscam",
-    "oscam-levi45_12079-803": "oscam45",
+    "oscam-levi45_12092-803": "oscam45",
     "ncam": "ncam", 
     "config": "config",
     "softcam.key": "softcamkey",
